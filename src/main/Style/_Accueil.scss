@@ -19,7 +19,7 @@
     // height: 100vh;
     height: auto;
     transform:translateY(-15vh);
-    max-height: 125vh;
+    // max-height: 125vh;
 
     .thumbs {
       display: none;
@@ -542,6 +542,7 @@
       // height: auto;
       overflow: hidden;
       height: 70vh;
+          transform:translateY(0vh);
       // background-color: #86c5e5;
 
       .control-dots {

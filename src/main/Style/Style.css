@@ -755,7 +755,6 @@
   overflow: hidden;
   height: auto;
   transform: translateY(-15vh);
-  max-height: 125vh;
 }
 #Accueil .Accueil_Slider-2 .thumbs {
   display: none;
@@ -1228,6 +1227,7 @@
   #Accueil .Accueil_Slider-2 {
     overflow: hidden;
     height: 70vh;
+    transform: translateY(0vh);
   }
   #Accueil .Accueil_Slider-2 .control-dots .dot {
     transform: scale(1.3);
