@@ -151,11 +151,11 @@ function Accueil({ GetImageToApp }) {
       <div className="Accueil_Slider-2">
         <Carousel>
           <div className="sliders">
-            <ImageBlurhashA src={ImageforIntro1} theHash={hashIntro1} />
+            <ImageBlurhashA src={ImageProjectO1} theHash={hashProjectO1} />
             <div className="sliders_inner_container">
               <div
                 style={{
-                  color: "#000",
+                  color: "#f1f1f1",
                 }}
                 className="slider_title"
               >
@@ -163,7 +163,7 @@ function Accueil({ GetImageToApp }) {
               </div>
               <div
                 style={{
-                  color: "#000",
+                  color: "#f1f1f1",
                 }}
                 className="slider_date"
               >
