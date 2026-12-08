@@ -6,6 +6,7 @@ import { ImageBlurhashA } from "./Image-Compona";
 import { ImageBlurhashB } from "./Image-Compona";
 import { ImageBlurhashC } from "./Image-Compona";
 
+import ImageProjectO1 from "../Style/Images/Project/Villa-Omaïs-26.jpg";
 import ImageforIntro1 from "../Style/Images/Project/Exterior-0.jpg";
 import ImageforIntro4 from "../Style/Images/Project/Pharmacie-3.jpg";
 
@@ -48,7 +49,6 @@ import ImageProjectR2 from "../Style/Images/Project/Façade-Immeuble-A-4.jpg";
 
 import ImageProjectS2 from "../Style/Images/Project/Appartement_Alya-4.jpg";
 
-import ImageProjectO1 from "../Style/Images/Project/Villa-Omaïs-26.jpg";
 import ImageProjectO2 from "../Style/Images/Project/Villa-Omaïs-46.jpg";
 import ImageProjectO3 from "../Style/Images/Project/Villa-Omaïs-43.jpg";
 // import ImageProjectO1 from "../Style/Images/Project/Villa-Omaïs-1.jpg";
